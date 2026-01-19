@@ -1,0 +1,171 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #222;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&q=80')
+        center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(75,0,130,0.9), rgba(0,18,51,0.9));
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: #00d4ff;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin: 25px 0;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 14px 32px;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: #00d4ff;
+    color: #001233;
+}
+
+.btn-primary:hover {
+    background: #00b8e6;
+}
+
+.btn-outline {
+    border: 2px solid #00d4ff;
+    color: #00d4ff;
+}
+
+.btn-outline:hover {
+    background: #00d4ff;
+    color: #001233;
+}
+
+/* FEATURES */
+.features {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 2.4rem;
+    margin-bottom: 50px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.feature-card {
+    padding: 35px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature-card span {
+    font-size: 2.5rem;
+}
+
+.feature-card h3 {
+    margin: 15px 0;
+}
+
+/* TRANSPORT */
+.transport {
+    background: #f0f7ff;
+    padding: 70px 20px;
+}
+
+.transport-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.transport-text {
+    flex: 1;
+}
+
+.transport-text h2 {
+    font-size: 2.2rem;
+    color: #001233;
+}
+
+.transport-text ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.transport-text li {
+    margin-bottom: 10px;
+}
+
+.transport-box {
+    flex: 1;
+    background: #001233;
+    color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.transport-box a {
+    color: #00d4ff;
+    font-weight: bold;
+    text-decoration: none;
+}
